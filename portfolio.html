@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Alexandre Mekarni</title>
+    <meta name="description" content="Les séries photographiques d'Alexandre Mekarni : Snapshots (street photography) et Recherches menées à l'Académie royale des Beaux-Arts de Bruxelles.">
+    <link rel="canonical" href="https://mekarni.fr/portfolio.html">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip" href="#contenu" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1><a href="index.html">Alexandre Mekarni</a></h1>
+            </div>
+            <nav class="nav" aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a></li>
+                    <li><a href="portfolio.html" aria-current="page" data-fr="Portfolio" data-en="Portfolio">Portfolio</a></li>
+                    <li><a href="professional-work.html" data-fr="Commandes" data-en="Professional Work">Commandes</a></li>
+                    <li><a href="about.html" data-fr="À propos" data-en="About">À propos</a></li>
+                    <li><a href="contact.html" data-fr="Contact" data-en="Contact">Contact</a></li>
+                </ul>
+                <button class="lang-toggle" type="button" aria-label="Switch to English">
+                    <span data-lang="fr">FR</span><span class="sep">/</span><span data-lang="en">EN</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenu" class="container">
+        <h1 class="page-title" data-fr="Portfolio" data-en="Portfolio">Portfolio</h1>
+        <p class="page-intro" data-fr="Séries personnelles et travaux de recherche. Chaque série se feuillette image par image." data-en="Personal series and research work. Each series is browsed image by image.">Séries personnelles et travaux de recherche. Chaque série se feuillette image par image.</p>
+
+        <div class="chips" id="chips"></div>
+        <div class="grille" id="grille"></div>
+
+        <noscript>
+            <p class="vide">La grille du portfolio nécessite JavaScript. Les séries restent accessibles directement : suite à la mise en ligne.</p>
+        </noscript>
+    </main>
+
+    <footer class="footer">
+        <div class="bio">
+            <p data-fr="Étudiant en master de photographie — ArBA-ESA, Bruxelles." data-en="Master’s student in photography — ArBA-ESA, Brussels.">Étudiant en master de photographie — ArBA-ESA, Bruxelles.</p>
+            <p>
+                <a href="mailto:alexandre@mekarni.fr">alexandre@mekarni.fr</a> —
+                <a href="https://www.instagram.com/alexandre_mekarni/" target="_blank" rel="noopener">@alexandre_mekarni</a>
+            </p>
+            <p class="copyright">© 2026 Alexandre Mekarni — Tous droits réservés</p>
+        </div>
+    </footer>
+
+    <script src="js/series.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
