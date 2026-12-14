@@ -379,11 +379,11 @@ a { color: inherit; }
     position: relative;
 }
 
-/* L'image n'est plus recadrée : object-fit contain + fond noir. */
+/* L'image n'est plus recadrée : object-fit contain, fond de page (clair). */
 .carousel {
     flex: 1;
     overflow: hidden;
-    background-color: #000;
+    background-color: transparent;
     aspect-ratio: 3 / 2;
     max-width: 960px;
     max-height: 70vh;

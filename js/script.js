@@ -90,7 +90,7 @@
             corps.className = 'carte-corps';
             var cat = document.createElement('span');
             cat.className = 'carte-cat';
-            cat.textContent = trad(CATEGORIES[serie.categorie] || { fr: serie.categorie, en: serie.categorie });
+            cat.textContent = trad(serie.sousTitre) || trad(CATEGORIES[serie.categorie] || { fr: serie.categorie, en: serie.categorie });
             corps.appendChild(cat);
             var titre = document.createElement('span');
             titre.className = 'carte-titre';
@@ -196,14 +196,14 @@
             if (titreEl) titreEl.textContent = trad(serie.titre);
             if (sousTitreEl) sousTitreEl.textContent = trad(serie.sousTitre);
             if (texteEl) texteEl.textContent = trad(serie.texte);
-            document.title = trad(serie.titre) + ' — Alexandre Mekarni';
+            document.title = trad(serie.titre) + ' : Alexandre Mekarni';
         }
         majTextes();
         track.textContent = '';
         liste.forEach(function (src, i) {
             var img = document.createElement('img');
             img.src = src;
-            img.alt = trad(serie.titre) + ' — ' + (i + 1) + ' / ' + liste.length;
+            img.alt = trad(serie.titre) + ', image ' + (i + 1) + ' sur ' + liste.length;
             img.loading = i === 0 ? 'eager' : 'lazy';
             img.addEventListener('click', function () { ouvrirPourBoite(i, img); });
             track.appendChild(img);
@@ -211,7 +211,7 @@
         function ouvrirPourBoite(position, origine) {
             var pourBoite = [];
             for (var k = 0; k < liste.length; k++) {
-                pourBoite.push({ src: liste[k], alt: trad(serie.titre) + ' — ' + (k + 1) });
+                pourBoite.push({ src: liste[k], alt: trad(serie.titre) + ', image ' + (k + 1) });
             }
             ouvrirBoite(pourBoite, position, origine);
         }
@@ -252,7 +252,7 @@
             majTextes();
             var imgs = track.querySelectorAll('img');
             for (var i = 0; i < imgs.length; i++) {
-                imgs[i].alt = trad(serie.titre) + ' — ' + (i + 1) + ' / ' + liste.length;
+                imgs[i].alt = trad(serie.titre) + ', image ' + (i + 1) + ' sur ' + liste.length;
             }
         });
     }

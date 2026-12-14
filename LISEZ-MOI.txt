@@ -1,0 +1,62 @@
+SITE ALEXANDRE MEKARNI : VERSION FINALE
+=======================================
+
+En ligne : https://alexandremekarni.github.io/website-portfolio/
+
+
+1. OU METTRE TES PHOTOS
+-----------------------
+Trois series, trois dossiers. Les fichiers s appellent 01.jpg, 02.jpg, 03.jpg...
+(numero sur DEUX chiffres, toujours .jpg en minuscules).
+
+    images/portfolio/espaces-imaginaires/01.jpg ...
+    images/portfolio/usine-audi/01.jpg ...
+    images/portfolio/memory-lodz/01.jpg ...
+
+Les images actuellement en place sont des IMAGES TEMPORAIRES (cadres gris
+numerotes). Tes photos les remplacent si tu gardes les memes noms.
+
+Pour les images de la page d accueil : images/hero/01.jpg a 04.jpg
+
+
+2. APRES AVOIR AJOUTE DES PHOTOS
+-------------------------------
+Ouvre js/series.js et mets le nombre exact de photos pour chaque serie :
+
+    nombre: 4        ->  devient  nombre: 9  si tu as 9 photos
+
+Si tu as MOINS de photos que le nombre indique, supprime dans le repo les
+images en trop (sinon un cadre temporaire reste visible).
+Si tu en as PLUS, augmente le nombre, sinon les dernieres ne s affichent pas.
+
+
+3. POIDS DES IMAGES
+-------------------
+Cibles : plus grand cote 1600 px (2000 px pour l accueil), moins de 300 Ko
+par image, JPEG qualite 80.
+Le script preparer-images-mac.sh (fourni separement) fait le redimensionnement
+et le renommage en une commande.
+
+
+4. METTRE A JOUR LE SITE
+------------------------
+Sur GitHub : Add file > Upload files, glisser les fichiers, Commit changes.
+Attendre 2-3 minutes, puis forcer le rechargement (Cmd + Maj + R).
+
+
+5. STRUCTURE
+------------
+    index.html              accueil
+    portfolio.html          grille des series
+    serie.html              page d une serie (sert pour toutes)
+    about.html              a propos
+    professional-work.html  commandes
+    contact.html            contact
+    css/style.css
+    js/series.js            LA LISTE DES SERIES (le seul fichier a editer)
+    js/i18n.js              bascule FR / EN
+    js/script.js            grille, carrousel, plein ecran
+    images/                 hero + une serie par dossier
+
+Principe du site : sobre. Seuls des faits verifiables y figurent.
+Aucune description de ce que tu photographies : les images parlent.
